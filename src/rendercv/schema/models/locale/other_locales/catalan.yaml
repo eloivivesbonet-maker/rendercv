@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../../../../schema.json
+locale:
+  language: catalan
+  last_updated: Última actualització
+  month: mes
+  months: mesos
+  year: any
+  years: anys
+  present: actualitat
+  phrases:
+    degree_with_area: DEGREE en AREA
+  month_abbreviations:
+    - Gen
+    - Febr
+    - Març
+    - Abr
+    - Maig
+    - Juny
+    - Jul
+    - Ag
+    - Set
+    - Oct
+    - Nov
+    - Des
+  month_names:
+    - Gener
+    - Febrer
+    - Març
+    - Abril
+    - Maig
+    - Juny
+    - Juliol
+    - Agost
+    - Setembre
+    - Octubre
+    - Novembre
+    - Desembre

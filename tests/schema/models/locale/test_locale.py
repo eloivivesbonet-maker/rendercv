@@ -53,6 +53,8 @@ def test_flag_emoji_defined_for_all_locales(language: str):
         ("arabic", "\U0001f1f8\U0001f1e6"),  # 🇸🇦
         ("french", "\U0001f1eb\U0001f1f7"),  # 🇫🇷
         ("japanese", "\U0001f1ef\U0001f1f5"),  # 🇯🇵
+        # Catalonia (region ES-CT)
+        ("catalan", "\U0001f3f4\U000e0065\U000e0073\U000e0063\U000e0074\U000e007f"),
     ],
 )
 def test_flag_emoji_values(language: str, expected: str):

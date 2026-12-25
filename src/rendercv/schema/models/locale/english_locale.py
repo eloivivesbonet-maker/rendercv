@@ -110,6 +110,7 @@ class EnglishLocale(BaseModelWithoutExtraKeys):
             Two-letter ISO 639-1 language code for Typst and HTML.
         """
         return {
+            "catalan": "ca",
             "danish": "da",
             "dutch": "nl",
             "english": "en",
@@ -147,6 +148,13 @@ class EnglishLocale(BaseModelWithoutExtraKeys):
         Returns:
             Flag emoji string (e.g., "🇬🇧" for English).
         """
+        # Catalonia has no two-letter country code. Its flag is the Unicode tag
+        # sequence for the region ES-CT: a black flag, the region's letters as
+        # tag characters, and a cancel tag.
+        if self.language == "catalan":
+            region = "".join(chr(0xE0000 + ord(c)) for c in "esct")
+            return f"\U0001f3f4{region}\U000e007f"
+
         country = {
             "arabic": "SA",
             "danish": "DK",
